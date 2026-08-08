@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Our Little Lucky Day 🍀</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         BACKGROUND CLOVERS
+    ====================================== -->
+
+    <div
+        class="clover-container"
+        id="cloverContainer"
+    ></div>
+
+
+    <!-- =====================================
+         SPARKLES
+    ====================================== -->
+
+    <div
+        class="sparkle-container"
+        id="sparkleContainer"
+    ></div>
+
+
+    <!-- =====================================
+         MUSIC
+    ====================================== -->
+
+    <audio
+        id="backgroundMusic"
+        loop
+    >
+        <source
+            src="music/lucky.mp3"
+            type="audio/mpeg"
+        >
+    </audio>
+
+
+    <!-- MUSIC BUTTON -->
+
+    <button
+        id="musicButton"
+        class="music-button"
+        aria-label="เปิดหรือปิดเพลง"
+    >
+        ♫
+    </button>
+
+
+
+    <!-- =====================================
+         PAGE 1
+         GIFT
+    ====================================== -->
+
+    <section
+        id="giftPage"
+        class="page active"
+    >
+
+        <div class="gift-content">
+
+
+            <p class="small-title">
+                A little gift for you
+            </p>
+
+
+            <h1>
+                Our Little<br>
+                <span>Lucky Day</span> 🍀
+            </h1>
+
+
+            <p class="gift-description">
+                มีบางอย่างอยากมอบให้เบ๊บ
+            </p>
+
+
+            <!-- GIFT -->
+
+            <div
+                id="giftButton"
+                class="gift-wrapper"
+            >
+
+                <div class="gift-glow"></div>
+
+
+                <div class="gift-box">
+
+                    <div class="gift-lid">
+
+                        <div class="ribbon"></div>
+
+                    </div>
+
+
+                    <div class="gift-body">
+
+                        <div class="ribbon vertical"></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gift-shadow"></div>
+
+            </div>
+
+
+            <button
+                id="openGift"
+                class="main-button"
+            >
+                Open the gift ♡
+            </button>
+
+
+            <p class="click-hint">
+                กดเปิดของขวัญสิ 🍀
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         PAGE 2
+         LUCKY METER
+    ====================================== -->
+
+    <section
+        id="luckyPage"
+        class="page"
+    >
+
+        <div class="lucky-content">
+
+
+            <div class="lucky-clover">
+                🍀
+            </div>
+
+
+            <p class="small-title">
+                A little question...
+            </p>
+
+
+            <h2>
+                Do you know<br>
+                <span>how lucky I am?</span>
+            </h2>
+
+
+            <!-- LUCKY METER -->
+
+            <div class="meter-wrapper">
+
+
+                <div class="meter-label">
+
+                    <span id="meterText">
+                        Just a little lucky...
+                    </span>
+
+                    <span
+                        id="meterPercent"
+                        class="meter-percent"
+                    >
+                        0%
+                    </span>
+
+                </div>
+
+
+                <div class="meter">
+
+                    <div
+                        id="meterFill"
+                        class="meter-fill"
+                    >
+
+                        <div class="meter-shine"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLOVER MILESTONES -->
+
+                <div class="meter-clovers">
+
+                    <span>🍀</span>
+
+                    <span>🍀</span>
+
+                    <span>🍀</span>
+
+                    <span>🍀</span>
+
+                    <span>🍀</span>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- FINAL LUCKY MESSAGE -->
+
+            <div
+                id="luckyFinal"
+                class="lucky-final"
+            >
+
+                <div class="final-lucky-percent">
+                    100%
+                </div>
+
+
+                <p>
+                    Because I found you. ♡
+                </p>
+
+
+                <span>
+                    การมีเบ๊บอยู่ในชีวิต
+                    คือหนึ่งในความโชคดีที่สุดของเค้า
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         PAGE 3
+         LETTER PAGE 1
+    ====================================== -->
+
+    <section
+        id="letterPage1"
+        class="page"
+    >
+
+        <div class="letter-wrapper">
+
+
+            <div class="letter-paper">
+
+
+                <div class="letter-decoration">
+                    🍀
+                </div>
+
+
+                <p class="letter-small-title">
+                    To my favorite person
+                </p>
+
+
+                <h2>
+                    A little letter<br>
+                    <span>for you ♡</span>
+                </h2>
+
+
+                <div class="letter-line"></div>
+
+
+                <div class="letter-text">
+
+
+                    <p class="letter-opening">
+                        สุขสันต์วันครบรอบนะเบ๊บ ❤️
+                    </p>
+
+
+                    <p>
+                        จริง ๆ แล้วเค้าไม่ค่อยเก่งเรื่องการพูดความรู้สึกเท่าไหร่
+                        แต่ในวันแบบนี้เค้าอยากบอกให้เบ๊บรู้ว่า
+                        เค้ารู้สึกขอบคุณที่มีเบ๊บอยู่ในชีวิตมาก ๆ
+                    </p>
+
+
+                    <p>
+                        เบ๊บเป็นคนที่อบอุ่น ใจเย็น
+                        และน่ารักที่สุดเท่าที่เค้าเคยเจอมาเลย
+                        อยู่ด้วยแล้วสบายใจ
+                        จนบางครั้งเค้าก็ลืมไปว่า
+                        ตัวเองเคยต้องรับมือกับหลาย ๆ เรื่องคนเดียว
+                    </p>
+
+
+                    <p>
+                        ไม่ว่าจะเป็นวันที่เค้ามีความสุข
+                        วันที่เหนื่อย วันที่ท้อ
+                        หรือวันที่มีเรื่องให้คิดมากมาย
+                        เบ๊บก็ยังอยู่ตรงนี้เสมอ
+                        คอยรับฟัง คอยปลอบ
+                        คอยให้กำลังใจ
+                        และคอยจับมือพาเค้าผ่านทุกอย่างไปทีละนิด
+                    </p>
+
+
+                    <p>
+                        เค้ารู้ว่าตัวเองเป็นคนคิดมาก
+                        ขี้กังวล ขี้หงุดหงิด ขี้หึง
+                        และบางทีก็เอาแต่ใจ
+                        แต่เบ๊บก็ไม่เคยทำให้เค้ารู้สึกว่า
+                        ความรู้สึกเหล่านั้นเป็นเรื่องน่ารำคาญเลย
+                    </p>
+
+
+                    <p>
+                        กลับกัน เบ๊บเลือกที่จะอธิบาย
+                        เลือกที่จะเข้าใจ
+                        และเลือกที่จะทำให้เค้าสบายใจอยู่เสมอ
+                    </p>
+
+
+                    <p>
+                        สิ่งหนึ่งที่เค้ารู้สึกโชคดีมากๆ
+                        คือการที่เบ๊บใส่ใจเค้าในรายละเอียดเล็ก ๆ น้อย ๆ
+                        ที่หลายคนอาจมองข้าม
+                    </p>
+
+
+                    <p>
+                        คอยเป็นห่วงเรื่องการกิน การนอน สุขภาพ
+                        หรือแม้แต่เรื่องเล็กๆ ในชีวิตประจำวัน
+                        ทุกครั้งที่เบ๊บคอยบอก คอยเตือน หรือคอยดูแล
+                        เค้ารับรู้ได้เสมอว่ามันมาจากความรัก
+                        และความหวังดีจริง ๆ
+                    </p>
+
+
+                </div>
+
+
+                <div class="page-number">
+                    01 / 02
+                </div>
+
+
+            </div>
+
+
+            <button
+                id="nextPage"
+                class="next-button"
+            >
+                อ่านต่อ <span>→</span>
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         PAGE 4
+         LETTER PAGE 2
+    ====================================== -->
+
+    <section
+        id="letterPage2"
+        class="page"
+    >
+
+        <div class="letter-wrapper">
+
+
+            <div class="letter-paper">
+
+
+                <div class="letter-decoration">
+                    🌿
+                </div>
+
+
+                <div class="letter-line"></div>
+
+
+                <div class="letter-text">
+
+                      <p>
+                        ตลอดเวลาที่คบกันมา
+                        เบ๊บทำให้เค้ากลายเป็นคนที่ดีขึ้นในหลาย ๆ เรื่อง
+                        ทำให้เค้ารู้จักปล่อยวางมากขึ้น
+                        ยิ้มได้มากขึ้น
+                        และกล้าที่จะเชื่อใจใครสักคนมากขึ้น
+                    </p>
+
+
+                    <p>
+                        ถึงเราจะอยู่ไกลกัน
+                        แต่เค้าไม่เคยรู้สึกเหงาเลยสักครั้ง
+                        เพราะเบ๊บทำให้เค้ารู้สึกอยู่ตลอดว่า
+                        เรายังอยู่ข้างกันเสมอ
+                    </p>
+
+
+                    <p>
+                        ไม่ว่าจะหันไปเมื่อไหร่
+                        ก็จะเจอเบ๊บอยู่ตรงนั้น
+                    </p>
+
+
+                    <p>
+                        สำหรับเค้า เบ๊บไม่ใช่แค่คนรัก
+                        แต่เป็นทั้งเพื่อนสนิท เป็นความสบายใจ
+                        เป็นที่พักใจ และเป็นบ้านที่อบอุ่นที่สุด
+                    </p>
+
+
+                    <p class="highlight-text">
+                        บ้านที่ไม่ว่าเค้าจะเจอเรื่องแย่ ๆ อะไรมา
+                        พอกลับมาหาเบ๊บ
+                        ทุกอย่างก็ดูเบาลงเสมอ
+                    </p>
+
+
+                    <p>
+                        ขอบคุณที่เข้ามาในชีวิตเค้านะ
+                        ขอบคุณที่รักเค้า ดูแลเค้า
+                        เข้าใจเค้า
+                        และอยู่กับเค้าในทุกช่วงเวลา
+                    </p>
+
+
+                    <p>
+                        เค้าอาจไม่ได้เป็นคนที่สมบูรณ์แบบ
+                        แต่เค้าจะพยายามรักเบ๊บให้ดีที่สุด
+                        เท่าที่เค้าจะทำได้
+                    </p>
+
+
+                    <p class="final-letter">
+                        รักกิตนะ ❤️
+                        <br>
+                        และดีใจมาก ๆ
+                        ที่คนข้าง ๆ ของเค้าคือเธอ
+                    </p>
+
+
+                    <p class="anniversary-ending">
+                        สุขสันต์วันครบรอบนะ ❤️
+                    </p>
+
+
+                </div>
+
+
+                <div class="page-number">
+                    02 / 02
+                </div>
+
+
+            </div>
+
+
+            <button
+                id="toPicture"
+                class="next-button"
+            >
+                ยังมีอีกอย่าง <span>→</span>
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         PAGE 5
+         PICTURE
+    ====================================== -->
+
+    <section
+        id="picturePage"
+        class="page"
+    >
+
+        <div class="picture-content">
+
+
+            <p class="small-title">
+                Something I made for you
+            </p>
+
+
+            <h2>
+                A little gift for you
+            </h2>
+
+
+            <div class="picture-frame">
+
+
+                <div class="picture-tape tape-left"></div>
+
+                <div class="picture-tape tape-right"></div>
+
+
+                <img
+                    src="images/gift.jpg"
+                    alt="Our memory"
+                    class="anniversary-image"
+                >
+
+
+            </div>
+
+
+            <p class="picture-caption">
+                ภาพนี้ตั้งใจวาดให้เบ๊บนะ
+                ถึงจะใช้เวลานานกว่าที่คิด
+                แต่ก็อยากวาดมันให้เสร็จด้วยตัวเอง ♡
+            </p>
+
+
+            <button
+                id="toEnding"
+                class="next-button"
+            >
+                ไปต่อ <span>→</span>
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         PAGE 6
+         ENDING
+    ====================================== -->
+
+    <section
+        id="endingPage"
+        class="page"
+    >
+
+        <div class="ending-content">
+
+
+            <div class="big-clover">
+                🍀
+            </div>
+
+
+            <p class="small-title">
+                Happy Anniversary
+            </p>
+
+
+            <h2>
+                I feel lucky<br>
+                <span>every day with you.</span>
+            </h2>
+
+
+            <div class="ending-line"></div>
+
+
+            <p class="ending-text">
+
+                ในทุกช่วงเวลาของชีวิต
+                การได้พบกับเบ๊บ
+                คงเป็นความบังเอิญที่เค้าชอบที่สุดเสมอ
+
+            </p>
+
+
+            <p class="final-message">
+
+                ขอบคุณที่ทำให้เค้ารู้สึกว่า
+                เป็นคนโชคดีในทุก ๆ วัน ❤️
+
+            </p>
+
+
+            <div class="final-clover">
+                🍀
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
